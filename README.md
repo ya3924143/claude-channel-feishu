@@ -63,7 +63,7 @@ Channel Server → Feishu API → message delivered
 ## Installation
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/claude-channel-feishu.git
+git clone https://github.com/ya3924143/claude-channel-feishu.git
 cd claude-channel-feishu
 npm install
 ```
@@ -234,7 +234,7 @@ Channel Server → 飞书 API → 发回消息给用户
 ## 安装
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/claude-channel-feishu.git
+git clone https://github.com/ya3924143/claude-channel-feishu.git
 cd claude-channel-feishu
 npm install
 ```
