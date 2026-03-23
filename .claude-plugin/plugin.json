@@ -1,0 +1,6 @@
+{
+  "name": "feishu",
+  "version": "1.0.0",
+  "description": "Feishu (飞书) channel for Claude Code — messaging bridge with WebSocket long-connection",
+  "keywords": ["feishu", "lark", "messaging", "channel", "mcp", "飞书"]
+}

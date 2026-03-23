@@ -1,0 +1,19 @@
+{
+  "name": "claude-channel-feishu",
+  "version": "1.0.0",
+  "description": "Feishu (飞书) channel for Claude Code — messaging bridge via WebSocket long-connection",
+  "type": "module",
+  "license": "Apache-2.0",
+  "scripts": {
+    "start": "node --import tsx/esm server.ts",
+    "dev": "node --import tsx/esm --watch server.ts"
+  },
+  "dependencies": {
+    "@larksuiteoapi/node-sdk": "^1.5.0",
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  }
+}

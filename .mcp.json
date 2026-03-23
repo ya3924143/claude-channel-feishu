@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "feishu": {
+      "command": "node",
+      "args": ["--import", "tsx/esm", "server.ts"],
+      "cwd": "${workspaceDir}"
+    }
+  }
+}
