@@ -26,7 +26,7 @@ WebSocket long-connection mode — no public IP, no reverse proxy needed.
 
 Built on the **Channels** protocol introduced in Claude Code v2.1.80.
 
-### Architecture
+### <img src="docs/icons/cpu.svg" width="18" height="18" /> Architecture
 
 ```
 Feishu user sends message
@@ -45,7 +45,7 @@ Feishu server  ──(WebSocket long-connection push)──►  Local Channel Se
                                                   Message delivered to user
 ```
 
-### Prerequisites
+### <img src="docs/icons/check.svg" width="18" height="18" /> Prerequisites
 
 | Requirement | Version / Notes |
 |---|---|
@@ -54,7 +54,7 @@ Feishu server  ──(WebSocket long-connection push)──►  Local Channel Se
 | Claude Code | v2.1.80+, requires a **claude.ai account** (API-key-only mode is not supported) |
 | Feishu app | Self-built internal enterprise app on [Feishu Open Platform](https://open.feishu.cn/app) |
 
-### Quick Setup — 3 Steps
+### <img src="docs/icons/rocket.svg" width="18" height="18" /> Quick Setup — 3 Steps
 
 **Step 1 — Install**
 
@@ -89,7 +89,7 @@ On success, Claude Code shows:
 Listening for channel messages from: server:feishu
 ```
 
-### Feishu Developer Console Setup
+### <img src="docs/icons/settings.svg" width="18" height="18" /> Feishu Developer Console Setup
 
 1. Go to [Feishu Open Platform](https://open.feishu.cn/app) → select or create an app
 2. **Enable Bot capability**: App features → Bot → Enable
@@ -106,7 +106,7 @@ Listening for channel messages from: server:feishu
 
 > Tip: Run `/feishu:setup` inside Claude Code for an interactive walkthrough of this process.
 
-### Usage
+### <img src="docs/icons/play.svg" width="18" height="18" /> Usage
 
 | Scenario | How to use |
 |---|---|
@@ -115,14 +115,14 @@ Listening for channel messages from: server:feishu
 
 Messages are pushed in real-time to your current Claude Code session. Claude replies automatically and the response is sent back via the bot.
 
-### Built-in Skills
+### <img src="docs/icons/star.svg" width="18" height="18" /> Built-in Skills
 
 | Command | Description |
 |---|---|
 | `/feishu:setup` | Interactive guide through Feishu Developer Console setup and credential configuration |
 | `/feishu:status` | Check credentials, API connectivity, and dependency status |
 
-### Project Structure
+### <img src="docs/icons/folder.svg" width="18" height="18" /> Project Structure
 
 ```
 claude-channel-feishu/
@@ -139,7 +139,7 @@ claude-channel-feishu/
 └── README.md
 ```
 
-### Limitations
+### <img src="docs/icons/warning.svg" width="18" height="18" /> Limitations
 
 - Text messages only — images, files, and voice messages are not supported
 - Launched with `--dangerously-load-development-channels` (development-stage flag)
