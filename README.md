@@ -1,5 +1,7 @@
 <div align="center">
 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:4158D0,100:43b5e0&height=180&section=header&text=Claude%20Channel%20Feishu&fontSize=42&fontColor=fff&animation=fadeIn&fontAlignY=36&desc=Feishu%20%E2%86%94%20Claude%20Code%20Bridge%20%E2%80%94%20WebSocket%20%C2%B7%20MCP%20Protocol&descSize=14&descAlignY=56&descAlign=50" alt="header"/>
+
 # claude-channel-feishu
 
 <p>
@@ -280,3 +282,5 @@ Listening for channel messages from: server:feishu
 ### 许可证
 
 Apache 2.0
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:4158D0,100:43b5e0&height=100&section=footer" alt="footer"/>
