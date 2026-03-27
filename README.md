@@ -68,6 +68,8 @@ cd claude-channel-feishu
 npm install
 ```
 
+> **Note:** This project uses [tsx](https://github.com/privatenumber/tsx) as the TypeScript runtime. No separate build step is needed — TypeScript files are executed directly.
+
 ---
 
 ## Configure Credentials
@@ -100,6 +102,12 @@ claude --dangerously-load-development-channels server:feishu
 On success, Claude Code shows:
 ```
 Listening for channel messages from: server:feishu
+```
+
+To run the server independently (useful for testing):
+
+```bash
+npm start
 ```
 
 ---
@@ -239,6 +247,8 @@ cd claude-channel-feishu
 npm install
 ```
 
+> **说明：** 本项目使用 [tsx](https://github.com/privatenumber/tsx) 作为 TypeScript 运行时，无需单独的构建步骤，TypeScript 文件可直接执行。
+
 ---
 
 ## 配置凭据
@@ -271,6 +281,12 @@ claude --dangerously-load-development-channels server:feishu
 启动成功后，Claude Code 会显示：
 ```
 Listening for channel messages from: server:feishu
+```
+
+如需单独运行服务器（例如测试用）：
+
+```bash
+npm start
 ```
 
 ---
