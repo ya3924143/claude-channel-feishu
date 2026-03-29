@@ -136,6 +136,38 @@ Messages are pushed in real-time to your current Claude Code session. Claude rep
 | `/feishu:setup` | Interactive guide through Feishu Developer Console setup and credential configuration |
 | `/feishu:status` | Check credentials, API connectivity, and dependency status |
 
+### <img src="docs/icons/settings.svg" width="18" height="18" /> Lark CLI (Optional)
+
+[Lark CLI](https://github.com/larksuite/cli) is an official command-line tool from Lark/Feishu that provides direct access to Feishu APIs (calendar, docs, sheets, IM, etc.) and Claude Code skills integration.
+
+**Install:**
+
+```bash
+npm install -g @larksuite/cli
+npx skills add larksuite/cli -y -g
+```
+
+**Configure & Authorize:**
+
+```bash
+lark-cli config init          # Configure app credentials
+lark-cli auth login --recommend  # Authorize with recommended permissions
+lark-cli auth status          # Verify authorization status
+```
+
+**Included Skills (19):**
+
+| Category | Skills |
+|---|---|
+| Productivity | `lark-calendar`, `lark-task`, `lark-mail`, `lark-minutes` |
+| Documents | `lark-doc`, `lark-sheets`, `lark-wiki`, `lark-whiteboard` |
+| Storage | `lark-drive`, `lark-base` |
+| Communication | `lark-im`, `lark-vc`, `lark-contact`, `lark-event` |
+| Tools | `lark-openapi-explorer`, `lark-skill-maker`, `lark-shared` |
+| Workflows | `lark-workflow-meeting-summary`, `lark-workflow-standup-report` |
+
+> **Note:** Lark CLI is independent of this channel plugin. The channel plugin bridges Feishu messages into Claude Code sessions, while Lark CLI provides direct API access to Feishu services. They complement each other.
+
 ### <img src="docs/icons/folder.svg" width="18" height="18" /> Project Structure
 
 ```
@@ -293,6 +325,38 @@ npm start
 |---|---|
 | `/feishu:setup` | 引导完成飞书开发者控制台配置和凭据设置 |
 | `/feishu:status` | 检查凭据、API 连通性、依赖安装状态 |
+
+### 飞书 CLI（可选）
+
+[Lark CLI](https://github.com/larksuite/cli) 是飞书官方命令行工具，提供对飞书 API（日历、文档、表格、消息等）的直接访问和 Claude Code Skills 集成。
+
+**安装：**
+
+```bash
+npm install -g @larksuite/cli
+npx skills add larksuite/cli -y -g
+```
+
+**配置与授权：**
+
+```bash
+lark-cli config init          # 配置应用凭据
+lark-cli auth login --recommend  # 授权登录（自动选择常用权限）
+lark-cli auth status          # 查看授权状态
+```
+
+**包含 19 个 Skills：**
+
+| 分类 | Skills |
+|---|---|
+| 效率工具 | `lark-calendar`、`lark-task`、`lark-mail`、`lark-minutes` |
+| 文档协作 | `lark-doc`、`lark-sheets`、`lark-wiki`、`lark-whiteboard` |
+| 存储管理 | `lark-drive`、`lark-base` |
+| 通信协作 | `lark-im`、`lark-vc`、`lark-contact`、`lark-event` |
+| 开发工具 | `lark-openapi-explorer`、`lark-skill-maker`、`lark-shared` |
+| 工作流 | `lark-workflow-meeting-summary`、`lark-workflow-standup-report` |
+
+> **说明：** Lark CLI 与本 Channel 插件相互独立。Channel 插件将飞书消息桥接到 Claude Code 会话，而 Lark CLI 提供对飞书服务的直接 API 访问，两者互补使用。
 
 ### 当前限制
 
